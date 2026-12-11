@@ -1,0 +1,48 @@
+.language-switcher {
+	position: absolute;
+	z-index: 10001;
+	top: 0.75rem;
+	right: 1rem;
+	color: #fff;
+	font-size: 0.9rem;
+}
+
+.language-switcher summary {
+	display: list-item;
+	cursor: pointer;
+	padding: 0.25rem 0.75rem;
+	border: 1px solid rgba(255, 255, 255, 0.55);
+	border-radius: 0.4rem;
+}
+
+.language-switcher ul {
+	position: absolute;
+	top: 100%;
+	right: 0;
+	min-width: 8rem;
+	margin: 0.25rem 0 0;
+	padding: 0.25rem;
+	list-style: none;
+	color: #352e49;
+	background: #fff;
+	border-radius: 0.4rem;
+	box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.2);
+}
+
+.language-switcher li {
+	padding: 0;
+}
+
+.language-switcher a {
+	display: block;
+	padding: 0.35rem 0.65rem;
+	border: 0;
+	border-radius: 0.25rem;
+}
+
+.language-switcher a:hover,
+.language-switcher a:focus-visible,
+.language-switcher a[aria-current="page"] {
+	color: #352e49;
+	background: #eeeaf5;
+}

@@ -1,3 +1,17 @@
+.partner-actions {
+    flex-wrap: wrap;
+    row-gap: 0.75rem;
+}
+
+.partner-actions .button {
+    max-width: 100%;
+    height: auto;
+    min-height: 2.75em;
+    padding: 0.625em 1.25em;
+    line-height: 1.5;
+    white-space: normal;
+}
+
 .partner-main {
     display: flow-root;
 }
